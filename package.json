@@ -1,0 +1,52 @@
+{
+  "name": "context-armor",
+  "version": "0.1.0",
+  "description": "Local-first preflight scanner for secrets, PII, and risky documents before AI agents read your workspace.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./rules": "./src/rules.js"
+  },
+  "bin": {
+    "context-armor": "./bin/context-armor.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/context-armor.js && node --check src/*.js",
+    "prepack": "npm run lint && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "codex",
+    "cursor",
+    "gemini",
+    "privacy",
+    "pii",
+    "secrets",
+    "security",
+    "dlp",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feelyday/context-armor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/feelyday/context-armor/issues"
+  },
+  "homepage": "https://github.com/feelyday/context-armor#readme",
+  "license": "Apache-2.0",
+  "author": "Context Armor contributors"
+}

@@ -1,0 +1,34 @@
+name: Bug report
+description: Report incorrect behavior without sharing sensitive data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Never paste live credentials or real personal data. Use synthetic examples only.
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include the command, expected behavior, and actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Context Armor version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Node.js and operating system
+      placeholder: Node 24.5.0, macOS 15
+    validations:
+      required: true
+  - type: textarea
+    id: synthetic
+    attributes:
+      label: Minimal synthetic reproduction
+      render: text

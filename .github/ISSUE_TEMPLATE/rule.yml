@@ -1,0 +1,33 @@
+name: Detection rule request
+description: Propose a precise secret, PII, or document rule.
+title: "[Rule]: "
+labels: [enhancement, detection]
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic or vendor-documented test values only.
+  - type: input
+    id: format
+    attributes:
+      label: Format or document type
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region or ecosystem
+      placeholder: Korea, npm, AWS, global
+  - type: textarea
+    id: validation
+    attributes:
+      label: How can it be validated precisely?
+      description: Describe checksums, prefixes, context, or exclusion rules.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Synthetic positive and negative examples
+      render: text
+    validations:
+      required: true
