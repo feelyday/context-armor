@@ -1,8 +1,9 @@
 name: Publish npm package
 
 on:
-  release:
-    types: [published]
+  # v0.1.0 is bootstrapped from a verified local publish. Re-enable the
+  # release trigger after npm Trusted Publishing is connected.
+  workflow_dispatch:
 
 permissions:
   contents: read

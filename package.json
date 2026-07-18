@@ -9,7 +9,7 @@
     "./rules": "./src/rules.js"
   },
   "bin": {
-    "context-armor": "./bin/context-armor.js"
+    "context-armor": "bin/context-armor.js"
   },
   "files": [
     "bin",
