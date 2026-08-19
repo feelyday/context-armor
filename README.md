@@ -150,6 +150,8 @@ Rules favor precision over counting every possible secret. Please open an issue 
 
 IBAN detection uses a fixed country-code length table and ISO 13616 mod-97 validation. Shape alone is not enough to report a finding.
 
+The country-length table is based on the [Swift ISO 13616 IBAN Registry](https://www.swift.com/standards/data-standards/iban-international-bank-account-number).
+
 Supported country-code lengths:
 
 ```text
