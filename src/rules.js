@@ -1,4 +1,4 @@
-import { isLikelyPlaceholder, isValidKoreanRrn, passesLuhn } from "./validators.js";
+import { isLikelyPlaceholder, isValidIban, isValidKoreanRrn, passesLuhn } from "./validators.js";
 
 export const severityRank = Object.freeze({
   none: 99,
@@ -132,6 +132,15 @@ export const contentRules = [
     validate: passesLuhn,
     description: "A formatted, Luhn-valid payment card number was found.",
     tags: ["pii", "payments"],
+  }),
+  patternRule({
+    id: "PII_IBAN",
+    title: "International Bank Account Number",
+    severity: "high",
+    pattern: /\b[A-Z]{2}\d{2}(?:[ ]?[A-Z0-9]){11,30}\b/gi,
+    validate: isValidIban,
+    description: "An ISO 13616 IBAN passed supported-country length and mod-97 validation.",
+    tags: ["pii", "financial", "iban"],
   }),
   patternRule({
     id: "PII_US_SSN",
